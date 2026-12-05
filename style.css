@@ -427,3 +427,91 @@ footer .footer-brand {
     }
 }
 
+/* GODAVARIYA DESTINATION COLLECTION */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 45px auto 0;
+}
+
+.destination-card {
+    min-width: 0;
+    overflow: hidden;
+    background: #fffdf7;
+    border-radius: 15px;
+    border: 1px solid rgba(198, 161, 91, 0.4);
+    box-shadow: 0 8px 25px rgba(5, 43, 37, 0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 35px rgba(5, 43, 37, 0.16);
+}
+
+.destination-card img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    background: #e5dfce;
+}
+
+.destination-info {
+    padding: 27px;
+}
+
+.destination-info span {
+    color: #a17b35;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.destination-info h3 {
+    margin: 10px 0 15px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 29px;
+    line-height: 1.3;
+    color: #073b32;
+}
+
+.destination-info p {
+    margin: 12px 0;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #58645d;
+}
+
+.destination-info .telugu-description {
+    padding: 13px;
+    border-left: 3px solid #c6a15b;
+    background: #f5f0e3;
+    color: #34483e;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.destination-info strong {
+    color: #073b32;
+}
+
+@media (max-width: 700px) {
+    .destination-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .destination-card img {
+        height: 230px;
+    }
+
+    .destination-info {
+        padding: 21px;
+    }
+}
+
+
