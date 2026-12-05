@@ -267,3 +267,84 @@ footer h2 {
         min-height: 550px;
     }
 }
+
+/* GODAVARIYA CONTENT SECTIONS */
+
+.content-section {
+    padding: 85px 7%;
+    text-align: center;
+    background: #f8f5eb;
+}
+
+.content-section.alternate {
+    background: #eee9da;
+}
+
+.content-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 5vw, 48px);
+    color: #124936;
+    margin: 15px 0;
+}
+
+.section-intro {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    line-height: 1.9;
+    color: #666;
+}
+
+.place-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    margin-top: 35px;
+}
+
+.place-card {
+    background: #073b2d;
+    color: white;
+    padding: 32px 24px;
+    min-width: 0;
+    border-bottom: 4px solid #d9b66f;
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-7px);
+}
+
+.place-card h3 {
+    color: #e8c77f;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    margin-bottom: 14px;
+}
+
+.place-card p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #f2eadb;
+}
+
+.place-card span {
+    display: inline-block;
+    margin-top: 18px;
+    color: #e8c77f;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 850px) {
+    .place-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .place-grid {
+        grid-template-columns: 1fr;
+    }
+}
