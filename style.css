@@ -159,6 +159,44 @@ nav a:hover {
 }
 
 .collection-card {
+    width: 100%;
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
+
+}
+
+.collection-card {
+    width: 100%;
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+}
+
+.collection-card {
+    width: 100%;
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+}
+
+.collection-card {
     min-width: 0;
     overflow-wrap: break-word;
 }
