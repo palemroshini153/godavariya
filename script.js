@@ -4,83 +4,69 @@ const languageBtn = document.getElementById("languageBtn");
 let currentLanguage = "en";
 
 const translations = {
-    en: {
-        nav: ["Home", "Explore", "Temples", "Food", "Culture"],
-        welcome: "WELCOME TO THE LAND OF STORIES",
-        subtitle: "The World of Godavari & Konaseema",
-        tagline: "నదుల అందం • నేల గొప్పతనం • సంస్కృతి వైభవం",
-        description: "Discover the beauty of rivers, the glory of temples, the flavours of tradition and the timeless stories of Godavari.",
-        button: "BEGIN YOUR JOURNEY",
-        label: "A LAND OF BEAUTY AND HERITAGE",
-        introTitle: "Where Every Story Begins",
-        introText: "Explore the rivers, sacred temples, natural wonders, traditional food and living culture of the Godavari region.",
-        collectionTitle: "Discover Our Heritage",
-        cards: [
-            ["Divine Heritage", "Explore sacred temples and spiritual traditions."],
-            ["Nature & Escapes", "Discover rivers, waterfalls and beautiful landscapes."],
-            ["Flavours of Godavari", "Taste the traditional recipes and famous sweets."],
-            ["Culture & Traditions", "Experience festivals, heritage and village life."]
-        ],
-        konaseemaTitle: "A Glimpse of Konaseema",
-        konaseemaText: "A beautiful land of coconut groves, green fields and peaceful waterways.",
-        footer: "Preserving the stories of Godavari & Konaseema."
-    },
-
     te: {
-        nav: ["హోమ్", "ప్రదేశాలు", "దేవాలయాలు", "ఆహారం", "సంస్కృతి"],
-        welcome: "కథల నేలకి స్వాగతం",
-        subtitle: "గోదావరి మరియు కోనసీమ ప్రపంచం",
-        tagline: "నదుల అందం • నేల గొప్పతనం • సంస్కృతి వైభవం",
-        description: "గోదావరి నదుల అందాలు, దేవాలయాల వైభవం, సంప్రదాయ రుచులు మరియు తరతరాల కథలను అన్వేషించండి.",
-        button: "మీ ప్రయాణాన్ని ప్రారంభించండి",
-        label: "అందం మరియు వారసత్వం కలిగిన నేల",
-        introTitle: "ప్రతి కథ మొదలయ్యే చోటు",
-        introText: "గోదావరి ప్రాంతంలోని నదులు, పవిత్ర దేవాలయాలు, ప్రకృతి అందాలు, సంప్రదాయ ఆహారం మరియు సంస్కృతిని అన్వేషించండి.",
-        collectionTitle: "మన వారసత్వాన్ని తెలుసుకోండి",
-        cards: [
-            ["దైవిక వారసత్వం", "పవిత్ర దేవాలయాలు మరియు ఆధ్యాత్మిక సంప్రదాయాలను తెలుసుకోండి."],
-            ["ప్రకృతి అందాలు", "నదులు, జలపాతాలు మరియు అందమైన ప్రకృతి ప్రదేశాలను చూడండి."],
-            ["గోదావరి రుచులు", "సంప్రదాయ వంటకాలు మరియు ప్రసిద్ధ మిఠాయిలను ఆస్వాదించండి."],
-            ["సంస్కృతి మరియు సంప్రదాయాలు", "పండుగలు, వారసత్వం మరియు గ్రామీణ జీవితాన్ని అనుభవించండి."]
-        ],
-        konaseemaTitle: "కోనసీమ అందాల ఒక చూపు",
-        konaseemaText: "కొబ్బరి తోటలు, పచ్చని పొలాలు మరియు ప్రశాంతమైన కాలువలతో అందమైన ప్రాంతం.",
-        footer: "గోదావరి మరియు కోనసీమ కథలను కాపాడుదాం."
+        "Home": "హోమ్",
+        "Temples": "దేవాలయాలు",
+        "Tourism": "పర్యాటకం",
+        "Food": "ఆహారం",
+        "Traditions": "సంప్రదాయాలు",
+        "Stories": "కథలు",
+        "The World of Godavari & Konaseema": "గోదావరి మరియు కోనసీమ ప్రపంచం",
+        "Where every river has a story, every temple has a legacy, and every flavour has a memory.": "ప్రతి నదికీ ఒక కథ ఉంది, ప్రతి ఆలయానికీ ఒక చరిత్ర ఉంది, ప్రతి రుచికీ ఒక జ్ఞాపకం ఉంది.",
+        "Explore the Heritage": "వారసత్వాన్ని అన్వేషించండి",
+        "Discover Godavari": "గోదావరిని తెలుసుకోండి",
+        "A River, A Civilization, A Thousand Stories": "ఒక నది, ఒక నాగరికత, వెయ్యి కథలు",
+        "Explore the beauty, traditions, history and unforgettable flavours of the Godavari region.": "గోదావరి ప్రాంత అందాలు, సంప్రదాయాలు, చరిత్ర మరియు మరపురాని రుచులను అన్వేషించండి.",
+        "Sacred Temples": "పవిత్ర దేవాలయాలు",
+        "Discover ancient temples, architecture, festivals and spiritual traditions.": "ప్రాచీన దేవాలయాలు, శిల్పకళ, పండుగలు మరియు ఆధ్యాత్మిక సంప్రదాయాలను తెలుసుకోండి.",
+        "Explore Temples": "దేవాలయాలను చూడండి",
+        "Nature & Destinations": "ప్రకృతి మరియు పర్యాటక ప్రదేశాలు",
+        "Explore rivers, waterfalls, forests, islands and beautiful landscapes.": "నదులు, జలపాతాలు, అడవులు, దీవులు మరియు అందమైన ప్రకృతి దృశ్యాలను అన్వేషించండి.",
+        "Explore Places": "ప్రదేశాలను చూడండి",
+        "Flavours of Godavari": "గోదావరి రుచులు",
+        "Taste the famous sweets, traditional meals and special local recipes.": "ప్రసిద్ధ మిఠాయిలు, సంప్రదాయ భోజనాలు మరియు ప్రత్యేక స్థానిక వంటకాలను ఆస్వాదించండి.",
+        "Discover Food": "ఆహారాన్ని తెలుసుకోండి",
+        "Living Traditions": "జీవంతమైన సంప్రదాయాలు",
+        "Experience Sankranti, village festivals, folk arts and local culture.": "సంక్రాంతి, గ్రామ పండుగలు, జానపద కళలు మరియు స్థానిక సంస్కృతిని అనుభవించండి.",
+        "Explore Traditions": "సంప్రదాయాలను తెలుసుకోండి",
+        "River Chronicles": "నదీ కథలు",
+        "Read fascinating stories, local legends and memories of the Godavari.": "ఆసక్తికరమైన కథలు, స్థానిక గాథలు మరియు గోదావరి జ్ఞాపకాలను చదవండి.",
+        "Read Stories": "కథలను చదవండి",
+        "The Beauty of Konaseema": "కోనసీమ అందాలు",
+        "A land of coconut trees, green fields, winding waterways and warm hospitality.": "కొబ్బరి చెట్లు, పచ్చని పొలాలు, మెలికలు తిరిగే జలమార్గాలు మరియు ఆత్మీయ ఆతిథ్యానికి నిలయం కోనసీమ.",
+        "One authentic Konaseema photograph will be featured here.": "ఇక్కడ కోనసీమకు సంబంధించిన ఒక నిజమైన ఛాయాచిత్రం ఉంటుంది.",
+        "The World of Godavari & Konaseema": "గోదావరి మరియు కోనసీమ ప్రపంచం",
+        "The World of Godavari & Konaseema.": "గోదావరి మరియు కోనసీమ ప్రపంచం."
     }
 };
 
-function changeLanguage() {
-    const t = translations[currentLanguage];
+function translatePage(language) {
+    const elements = document.querySelectorAll(
+        "header a, .hero h2, .hero p, .hero a, section h2, section h3, section p, section a"
+    );
 
-    document.querySelectorAll("nav a").forEach((link, i) => {
-        link.textContent = t.nav[i];
+    elements.forEach((element) => {
+        if (!element.dataset.originalText) {
+            element.dataset.originalText = element.textContent.trim();
+        }
+
+        const original = element.dataset.originalText;
+
+        if (language === "te" && translations.te[original]) {
+            element.textContent = translations.te[original];
+        } else {
+            element.textContent = original;
+        }
     });
 
-    document.querySelector(".welcome").textContent = t.welcome;
-    document.querySelector(".hero h2").textContent = t.subtitle;
-    document.querySelector(".telugu").textContent = t.tagline;
-    document.querySelector(".description").textContent = t.description;
-    document.querySelector(".explore-btn").textContent = t.button;
-
-    document.querySelector(".section-label").textContent = t.label;
-    document.querySelector(".intro h2").textContent = t.introTitle;
-    document.querySelector(".intro p:last-child").textContent = t.introText;
-
-    document.querySelector(".collections h2").textContent = t.collectionTitle;
-
-    document.querySelectorAll(".collection-card").forEach((card, i) => {
-        card.querySelector("h3").textContent = t.cards[i][0];
-        card.querySelector("p").textContent = t.cards[i][1];
-    });
-
-    document.querySelector(".konaseema h2").textContent = t.konaseemaTitle;
-    document.querySelector(".konaseema p").textContent = t.konaseemaText;
-    document.querySelector("footer p:nth-of-type(1)").textContent = t.footer;
-
-    languageBtn.textContent = currentLanguage === "en" ? "English" : "తెలుగు";
+    if (languageBtn) {
+        languageBtn.textContent = language === "en" ? "తెలుగు" : "English";
+    }
 }
 
-languageBtn.addEventListener("click", () => {
-    currentLanguage = currentLanguage === "en" ? "te" : "en";
-    changeLanguage();
-});
+if (languageBtn) {
+    languageBtn.addEventListener("click", () => {
+        currentLanguage = currentLanguage === "en" ? "te" : "en";
+        translatePage(currentLanguage);
+    });
+}
